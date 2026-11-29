@@ -10,7 +10,8 @@ ARGVUS Dark theme, `lady-mist`, with its Sticky and Spaced layouts.
 | Display name | Lady Mist |
 | Mode | `dark` |
 | Package | `argvus-theme-lady-mist` |
-| Wallpaper | `/usr/share/backgrounds/argvus/abstract/dark/lady-mist-abstract.jxl` |
+| Default wallpaper | `/usr/share/backgrounds/argvus/abstract/dark/lady-mist-abstract.jxl` |
+| Additional wallpaper | `/usr/share/backgrounds/argvus/landscape/dark/lady-mist-landscape-dark.jxl` |
 
 The theme is `src/usr/share/argvus/themes/lady-mist/theme.toml`: its name,
 category, wallpaper and palette. Every component of the desktop renders its
